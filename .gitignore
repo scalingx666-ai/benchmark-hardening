@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+*.json
+!v2_report.sample.json
